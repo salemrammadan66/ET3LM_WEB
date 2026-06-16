@@ -1,0 +1,77 @@
+/* Login Page Specific Styles */
+.login-header {
+    background: linear-gradient(135deg, #1E90FF, #00BFFF);
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+    border-radius: 0 0 50px 50px;
+}
+.login-title {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+.login-subtitle {
+    font-size: 22px;
+    opacity: 0.9;
+}
+.login-section {
+    padding: 80px 0;
+    max-width: 500px;
+    margin: 0 auto;
+}
+.login-form {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.form-group {
+    margin-bottom: 25px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border 0.3s;
+}
+.form-group input:focus {
+    border-color: #1E90FF;
+    outline: none;
+}
+.login-btn {
+    width: 100%;
+    background: #1E90FF;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.login-btn:hover {
+    background: #00BFFF;
+}
+.register-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 16px;
+    color: #666;
+}
+.register-link a {
+    color: #1E90FF;
+    text-decoration: none;
+    font-weight: 600;
+}
+.register-link a:hover {
+    text-decoration: underline;
+}

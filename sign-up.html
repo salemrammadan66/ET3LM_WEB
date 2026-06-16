@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up - ET3LEM WEB</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="sign-up.css"> <!-- CSS خاص بالصفحة -->
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo-link">
+                <div class="nav-logo">
+                    <img src="images/logooo.png" alt="ET3LEM WEB Logo" class="logo-img">
+                    <span style="color:#1E90FF;">ET3LEM</span> WEB
+                </div>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <div class="dropdown">
+                    <a href="index.html#courses-section" class="dropbtn">Courses</a>
+                    <div class="dropdown-content">
+                        <a href="index.html#html-course">HTML</a>
+                        <a href="index.html#css-course">CSS</a>
+                        <a href="index.html#js-course">JavaScript</a>
+                    </div>
+                </div>
+                <a href="index.html#about-section">About</a>
+                <a href="index.html#team-section">Team</a>
+                <div class="dropdown">
+                    <a href="#" class="dropbtn">Register</a>
+                    <div class="dropdown-content">
+                        <a href="login.html">Login</a>
+                        <a href="sign-up.html">Sign Up</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <header class="sign-up-header">
+            <h1 class="sign-up-title">Sign Up for ET3LEM WEB</h1>
+            <p class="sign-up-subtitle">Create your account to access all courses and features</p>
+        </header>
+
+        <section class="sign-up-section">
+            <form class="sign-up-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Create a password" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password" required>
+                </div>
+                <button type="submit" class="sign-up-btn">Sign Up</button>
+            </form>
+            <p class="login-link">
+                Already have an account? <a href="login.html">Login here</a>
+            </p>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h2 class="footer-logo">
+                <span class="angle">&lt;</span>/ET3LEM WEB<span class="angle">&gt;</span>
+            </h2>
+            <p class="footer-copyright">&copy; 2025 ET3LEM WEB. All rights reserved.</p>
+            <a href="#" class="back-to-top">Back to the Top</a>
+        </div>
+    </footer>
+
+    <!-- Floating Back to Top Button -->
+    <div id="back-to-top" class="back-to-top-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>

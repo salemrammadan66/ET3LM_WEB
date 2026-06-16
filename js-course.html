@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Course - ET3LEM WEB</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="courses.css"> <!-- CSS خاص بالصفحة -->
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo-link">
+                <div class="nav-logo">
+                    <img src="images/logooo.png" alt="ET3LEM WEB Logo" class="logo-img">
+                    <span style="color:#1E90FF;">ET3LEM</span> WEB
+                </div>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <div class="dropdown">
+                    <a href="index.html#courses-section" class="dropbtn">Courses</a>
+                    <div class="dropdown-content">
+                        <a href="index.html#html-course">HTML</a>
+                        <a href="index.html#css-course">CSS</a>
+                        <a href="index.html#js-course">JavaScript</a>
+                    </div>
+                </div>
+                <a href="index.html#about-section">About</a>
+                <a href="index.html#team-section">Team</a>
+                <div class="dropdown">
+                    <a href="#" class="dropbtn">Register</a>
+                    <div class="dropdown-content">
+                        <a href="login.html">Login</a>
+                        <a href="sign-up.html">Sign Up</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <header class="course-header">
+            <h1 class="course-title">JavaScript Course</h1>
+            <p class="course-subtitle">Master JavaScript from Zero to Professional Level</p>
+        </header>
+
+        <!-- كارت المادة الرئيسي (بدون زرار) -->
+        <div class="main-course-card">
+            <div class="course-image" style="background-image: url('images/JavaScript pic.png');"></div>
+            <div class="course-content">
+                <h3 class="course-title">JavaScript</h3>
+                <p class="course-desc">JavaScript brings your website to life. It lets you create interactive elements like buttons, forms, animations, and dynamic content, allowing users to engage directly with your web pages.</p>
+            </div>
+        </div>
+
+        <!-- 9 كروت فيديوهات -->
+        <section class="videos-section">
+            <h2 class="videos-title">Video Lessons</h2>
+            <div class="videos-grid">
+                <div class="video-card">
+                    <h3>Introduction to JavaScript</h3>
+                    <a href="https://www.youtube.com/watch?v=W6NZfCO5SIk" target="_blank" class="watch-btn">Watch on YouTube</a>
+                </div>
+                <div class="video-card">
+                    <h3>JavaScript Variables & Data Types</h3>
+                    <a href="https://www.youtube.com/watch?v=OnDr4J2UXSA" target="_blank" class="watch-btn">Watch on YouTube</a>
+                </div>
+                <div class="video-card">
+                    <h3>JavaScript Functions</h3>
+                    <a href="https://www.youtube.com/watch?v=PkZNo7MFNFg" target="_blank" class="watch-btn">Watch on YouTube</a>
+                </div>
+                <div class="video-card">
+                    <h3>JavaScript Arrays & Objects</h3>
+                    <a href="https://www.youtube.com/watch?v=3PHX1v4pK4A" target="_blank" class="watch-btn">Watch on YouTube</a>
+                </div>
+                <div class="video-card">
+                    <h3>JavaScript DOM Manipulation</h3>
+                    <a href="https://www.youtube.com/watch?v=0ik6X4DJKek" target="_blank" class="watch-btn">Watch on YouTube</a>
+                </div>
+                <div class="video-card">
+                    <h3>JavaScript Events</h3>
+                    <a href="https://www.youtube.com/watch?v=7wC42HgLA4k" target="_blank" class="watch-btn">Watch on YouTube</a>
+                </div>
+                <div class="video-card">
+                    <h3>JavaScript Async/Await & Promises</h3>
+                    <a href="https://www.youtube.com/watch?v=PoRJizFvM7s" target="_blank" class="watch-btn">Watch on YouTube</a>
+                </div>
+                <div class="video-card">
+                    <h3>JavaScript ES6+ Features</h3>
+                    <a href="https://www.youtube.com/watch?v=1e7dX2lG5kQ" target="_blank" class="watch-btn">Watch on YouTube</a>
+                </div>
+                <div class="video-card">
+                    <h3>JavaScript Project (Build a Todo App)</h3>
+                    <a href="https://www.youtube.com/watch?v=dtKciwk_si4" target="_blank" class="watch-btn">Watch on YouTube</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h2 class="footer-logo">
+                <span class="angle">&lt;</span>/ET3LEM WEB<span class="angle">&gt;</span>
+            </h2>
+            <p class="footer-copyright">&copy; 2025 ET3LEM WEB. All rights reserved.</p>
+            <a href="#" class="back-to-top">Back to the Top</a>
+        </div>
+    </footer>
+
+    <!-- Floating Back to Top Button -->
+    <div id="back-to-top" class="back-to-top-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
